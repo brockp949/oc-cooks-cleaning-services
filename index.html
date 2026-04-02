@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cook's Cleaning Services — Anaheim, CA</title>
+  <meta name="description" content="Cook's Cleaning Services — Professional carpet and house cleaning in Anaheim and Orange County, CA.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    :root { --primary: #2563eb; --primary-dark: #1d4ed8; --accent: #22c55e; --text: #1a1a2e; --text-light: #555; --bg: #ffffff; --bg-alt: #f8f9fc; --radius: 12px; }
+    body { font-family: 'Inter', system-ui, sans-serif; color: var(--text); line-height: 1.6; }
+    a { text-decoration: none; color: inherit; }
+    .nav { position: fixed; top: 0; width: 100%; background: rgba(255,255,255,0.95); backdrop-filter: blur(10px); z-index: 100; border-bottom: 1px solid #eee; }
+    .nav-inner { max-width: 1200px; margin: 0 auto; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; }
+    .nav-brand { font-weight: 800; font-size: 1.4rem; color: var(--primary); }
+    .nav-links { display: flex; gap: 2rem; align-items: center; }
+    .nav-links a { font-weight: 500; font-size: 0.95rem; color: var(--text-light); }
+    .nav-cta { background: var(--primary); color: #fff !important; padding: 0.6rem 1.5rem; border-radius: 8px; font-weight: 600; }
+    .hero { padding: 8rem 2rem 5rem; background: linear-gradient(135deg, var(--bg-alt) 0%, #fff 100%); text-align: center; }
+    .hero h1 { font-size: clamp(2.2rem, 5vw, 3.5rem); font-weight: 800; line-height: 1.15; margin-bottom: 1.2rem; }
+    .hero h1 span { color: var(--primary); }
+    .hero p { font-size: 1.2rem; color: var(--text-light); max-width: 600px; margin: 0 auto 2rem; }
+    .hero-buttons { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+    .btn { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.9rem 2rem; border-radius: 10px; font-weight: 600; font-size: 1rem; transition: all 0.2s; border: none; cursor: pointer; }
+    .btn-primary { background: var(--primary); color: #fff; box-shadow: 0 4px 14px rgba(0,0,0,0.1); }
+    .btn-primary:hover { background: var(--primary-dark); transform: translateY(-1px); }
+    .btn-outline { background: transparent; color: var(--primary); border: 2px solid var(--primary); }
+    .btn-outline:hover { background: var(--primary); color: #fff; }
+    .services { padding: 5rem 2rem; background: var(--bg); }
+    .section-header { text-align: center; margin-bottom: 3rem; }
+    .section-header h2 { font-size: 2rem; font-weight: 700; margin-bottom: 0.5rem; }
+    .section-header p { color: var(--text-light); font-size: 1.1rem; }
+    .services-grid { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; }
+    .service-card { background: var(--bg-alt); border-radius: var(--radius); padding: 2rem; transition: transform 0.2s, box-shadow 0.2s; }
+    .service-card:hover { transform: translateY(-4px); box-shadow: 0 8px 30px rgba(0,0,0,0.08); }
+    .service-icon { width: 56px; height: 56px; background: var(--primary); border-radius: 12px; display: flex; align-items: center; justify-content: center; margin-bottom: 1.2rem; font-size: 1.5rem; }
+    .service-card h3 { font-size: 1.2rem; font-weight: 700; margin-bottom: 0.5rem; }
+    .service-card p { color: var(--text-light); font-size: 0.95rem; }
+    .about { padding: 5rem 2rem; background: var(--bg-alt); }
+    .about-inner { max-width: 800px; margin: 0 auto; text-align: center; }
+    .about-inner h2 { font-size: 2rem; font-weight: 700; margin-bottom: 1rem; }
+    .about-inner p { color: var(--text-light); font-size: 1.05rem; margin-bottom: 1rem; }
+    .reviews { padding: 5rem 2rem; background: var(--bg); }
+    .reviews-grid { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; }
+    .review-card { background: var(--bg-alt); border-radius: var(--radius); padding: 2rem; }
+    .review-stars { color: #f59e0b; font-size: 1.2rem; margin-bottom: 0.8rem; }
+    .review-text { color: var(--text-light); font-style: italic; margin-bottom: 1rem; font-size: 0.95rem; }
+    .review-author { font-weight: 600; font-size: 0.9rem; }
+    .cta-section { padding: 5rem 2rem; background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%); text-align: center; color: #fff; }
+    .cta-section h2 { font-size: 2rem; font-weight: 700; margin-bottom: 1rem; }
+    .cta-section p { font-size: 1.1rem; opacity: 0.9; margin-bottom: 2rem; max-width: 500px; margin-left: auto; margin-right: auto; }
+    .btn-white { background: #fff; color: var(--primary); font-weight: 700; }
+    .btn-white:hover { background: #f0f0f0; transform: translateY(-1px); }
+    .footer { padding: 3rem 2rem; background: var(--text); color: #ccc; text-align: center; }
+    .footer-inner { max-width: 1200px; margin: 0 auto; }
+    .footer-brand { font-weight: 700; font-size: 1.2rem; color: #fff; margin-bottom: 0.5rem; }
+    .footer-info { font-size: 0.9rem; margin-bottom: 0.3rem; }
+    .footer-copy { margin-top: 1.5rem; font-size: 0.8rem; opacity: 0.6; }
+    @media (max-width: 768px) { .nav-links { display: none; } .hero { padding: 7rem 1.5rem 3rem; } .services, .about, .reviews, .cta-section { padding: 3rem 1.5rem; } }
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="#" class="nav-brand">Cook's Cleaning</a>
+      <div class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#reviews">Reviews</a>
+        <a href="tel:9519776430" class="nav-cta">Call Now</a>
+      </div>
+    </div>
+  </nav>
+  <section class="hero">
+    <h1>Anaheim's <span>Carpet &amp; Cleaning</span> Specialists</h1>
+    <p>Cook's Cleaning Services brings your carpets and home back to life. Professional cleaning with results your whole family will notice.</p>
+    <div class="hero-buttons">
+      <a href="tel:9519776430" class="btn btn-primary">📞 Call for a Free Quote</a>
+      <a href="#services" class="btn btn-outline">Our Services</a>
+    </div>
+  </section>
+  <section class="services" id="services">
+    <div class="section-header">
+      <h2>What We Do</h2>
+      <p>Specialized cleaning services that restore and refresh your home.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card"><div class="service-icon">🧹</div><h3>Carpet Cleaning</h3><p>Deep steam cleaning that removes stains, odors, and allergens. Your carpets will look and feel brand new.</p></div>
+      <div class="service-card"><div class="service-icon">✨</div><h3>House Cleaning</h3><p>Full-home cleaning from top to bottom. Kitchens, bathrooms, living areas — all handled with care.</p></div>
+      <div class="service-card"><div class="service-icon">🏠</div><h3>Upholstery Cleaning</h3><p>Refresh your sofas, chairs, and fabric furniture. We remove dirt, pet hair, and stubborn stains.</p></div>
+      <div class="service-card"><div class="service-icon">🧽</div><h3>Tile &amp; Grout Cleaning</h3><p>Restore the original look of your tiles. We deep-clean grout lines so floors and walls shine again.</p></div>
+    </div>
+  </section>
+  <section class="about" id="about">
+    <div class="about-inner">
+      <h2>About Cook's Cleaning Services</h2>
+      <p>Cook's Cleaning Services is a family-owned business proudly serving Anaheim and the surrounding Orange County communities. We specialize in carpet cleaning and comprehensive home cleaning services.</p>
+      <p>Our team uses professional-grade equipment and safe, effective cleaning solutions. We're committed to quality results and treat every home as if it were our own.</p>
+      <p>From a single room to a whole house, Cook's gets the job done right — the first time.</p>
+    </div>
+  </section>
+  <section class="reviews" id="reviews">
+    <div class="section-header"><h2>What Our Customers Say</h2></div>
+    <div class="reviews-grid">
+      <div class="review-card"><div class="review-stars">★★★★★</div><p class="review-text">"Their carpet cleaning made my carpet look brand new. I couldn't believe the difference — old stains are completely gone."</p><div class="review-author">— Tony B., Anaheim</div></div>
+      <div class="review-card"><div class="review-stars">★★★★★</div><p class="review-text">"Fast, professional, and affordable. My whole house smells fresh and looks spotless. Will book again for sure."</p><div class="review-author">— Rachel N., Placentia</div></div>
+      <div class="review-card"><div class="review-stars">★★★★★</div><p class="review-text">"Hired them before selling my house. The place looked showroom-ready. Worth every dollar."</p><div class="review-author">— Marcus H., Fullerton</div></div>
+    </div>
+  </section>
+  <section class="cta-section">
+    <h2>Ready to Restore Your Home?</h2>
+    <p>Call today for a free quote. Serving Anaheim and all of Orange County.</p>
+    <a href="tel:9519776430" class="btn btn-white">Call (951) 977-6430</a>
+  </section>
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">Cook's Cleaning Services</div>
+      <div class="footer-info">2944 E Frontera St, Anaheim, CA</div>
+      <div class="footer-info">(951) 977-6430</div>
+      <div class="footer-copy">&copy; 2026 Cook's Cleaning Services. All rights reserved.</div>
+    </div>
+  </footer>
+</body>
+</html>
